@@ -1,5 +1,7 @@
 # Baca Qur'an
 
+Versi online (GitHub Pages): https://kenjiammar.github.io/baca-quran/
+
 Aplikasi web sederhana untuk belajar membaca Al-Qur'an, dirancang ramah untuk usia 50 tahun ke atas: tulisan besar, tombol lebar, kontras tinggi, dan langkah yang pendek-pendek.
 
 ## Cara membuka
